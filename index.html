@@ -157,6 +157,8 @@
   .card ul{list-style:none;display:flex;flex-direction:column;gap:9px}
   .card ul li{font-size:.9rem;color:var(--teal-ink);display:flex;gap:10px;align-items:flex-start}
   .card ul li:before{content:"✓";color:var(--teal);font-weight:800;flex:0 0 auto}
+  .card .more{display:inline-block;margin-top:20px;font-weight:700;font-size:.92rem;color:var(--teal)}
+  .card .more:hover{color:var(--orange)}
   .badge-soon{position:absolute;top:18px;right:18px;font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--orange);border:1px solid rgba(240,90,26,.35);background:var(--tint-orange);padding:4px 10px;border-radius:999px}
 
   /* SERVICES */
@@ -260,6 +262,7 @@
     </a>
     <nav class="links" id="navlinks">
       <a href="#products">Products</a>
+      <a href="#localbot">LocalBot</a>
       <a href="#services">Services</a>
       <a href="#case">Case Study</a>
       <a href="#about">About</a>
@@ -327,13 +330,14 @@
         <div class="ic teal">📍</div>
         <span class="tag">LocalBot</span>
         <h3>LocalBot</h3>
-        <p>A hyperlocal vendor platform that gives your neighbourhood milk, water and newspaper vendors a digital backbone — manage daily subscriptions with a single WhatsApp message.</p>
+        <p>A hyperlocal subscription platform that connects neighbourhood milk, water and newspaper vendors with the households they serve. Vendors get a digital backbone; customers get a simple daily routine and a prepaid wallet.</p>
         <ul>
-          <li>Subscriptions &amp; deliveries over WhatsApp</li>
-          <li>Pause, resume &amp; manage in one tap</li>
-          <li>Multilingual, built for local markets</li>
-          <li>Vendor dashboards &amp; smart delivery</li>
+          <li>Vendor and customer mobile apps</li>
+          <li>Daily, weekly or custom delivery schedules</li>
+          <li>Pause, skip and resume in a tap</li>
+          <li>Prepaid wallet with online top-up</li>
         </ul>
+        <a href="#localbot" class="more">Learn more about LocalBot →</a>
       </div>
       <div class="card reveal">
         <div class="ic orange">⏱️</div>
@@ -348,18 +352,82 @@
         </ul>
       </div>
       <div class="card reveal">
-        <span class="badge-soon">More soon</span>
-        <div class="ic teal">✨</div>
-        <span class="tag">The Bot Suite</span>
-        <h3>And more on the way</h3>
-        <p>We're expanding the Varniks bot family for new industries and workflows. Have a process worth automating? Let's build it together.</p>
+        <span class="badge-soon">Coming soon</span>
+        <div class="ic teal">⚡</div>
+        <span class="tag">Voltly</span>
+        <h3>Voltly</h3>
+        <p>A planned EV charging app for India that brings multiple charging networks into one place, so drivers and fleets spend less time hunting for a working charger.</p>
         <ul>
-          <li>Custom bots for your workflow</li>
-          <li>Industry-specific automation</li>
-          <li>Built on shared, proven foundations</li>
+          <li>One app across multiple charging networks</li>
+          <li>Slot booking to reserve a charger ahead of time</li>
+          <li>Subscription plans for regular drivers</li>
+          <li>A dashboard for fleet operators</li>
+        </ul>
+        <a href="#contact" class="more">Register your interest →</a>
+      </div>
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--muted);font-size:.98rem;margin-top:34px">More bots for new industries are on the way. Have a process worth automating? <a href="#contact" style="color:var(--teal);font-weight:700">Let's build it together →</a></p>
+  </div>
+</section>
+
+<!-- LOCALBOT -->
+<section id="localbot" class="sec-tint">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span>LocalBot · in pilot in Hyderabad</span>
+      <h2>Your neighbourhood vendors, on a digital backbone</h2>
+      <p>LocalBot connects milk, water and newspaper vendors with the households they serve. Customers subscribe once and get a steady daily routine; vendors know exactly what to deliver tomorrow.</p>
+    </div>
+
+    <div class="strip reveal">
+      <div class="b"><div class="n">Subscribe</div><div class="l">A household picks a vendor, a product and a delivery schedule.</div></div>
+      <div class="b"><div class="n">Approve</div><div class="l">The vendor reviews and approves the request in the vendor app.</div></div>
+      <div class="b"><div class="n">Deliver</div><div class="l">Tomorrow's deliveries are ready for the vendor ahead of time.</div></div>
+      <div class="b"><div class="n">Pay</div><div class="l">Each delivery is paid automatically from the customer's prepaid wallet.</div></div>
+    </div>
+
+    <div class="cards reveal" style="margin-top:28px">
+      <div class="card">
+        <div class="ic teal">🏪</div>
+        <span class="tag">For vendors</span>
+        <h3>Run the daily round with less paperwork</h3>
+        <p>Replace the notebook and the phone calls. Vendors see approved subscriptions, upcoming deliveries and their catalogue in one app.</p>
+        <ul>
+          <li>Approve or decline subscription requests</li>
+          <li>Today's and upcoming deliveries at a glance</li>
+          <li>Your own catalogue, prices and offers</li>
+          <li>Onboarding with verified business details</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ic orange">🏠</div>
+        <span class="tag">For households</span>
+        <h3>Daily essentials without the daily hassle</h3>
+        <p>Pick a neighbourhood vendor you trust, choose how often you want delivery, and let the routine run itself.</p>
+        <ul>
+          <li>Daily, weekly, weekend or custom-day schedules</li>
+          <li>Pause, skip or resume when plans change</li>
+          <li>Subscribe to products from the vendor you already know</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="ic teal">👛</div>
+        <span class="tag">Prepaid wallet</span>
+        <h3>Prepaid, the way daily vendors already work</h3>
+        <p>Top up online and each delivery is paid from your balance. It builds on the prepaid habit that neighbourhood vendors and households already know.</p>
+        <ul>
+          <li>Secure online top-up with Razorpay checkout</li>
+          <li>Daily deliveries paid automatically from your balance</li>
+          <li>Neighbourhood by neighbourhood, starting in Hyderabad</li>
         </ul>
       </div>
     </div>
+
+    <div class="hero-actions reveal" style="justify-content:center;margin-top:40px">
+      <a href="https://localbot.in" class="btn btn-primary" target="_blank" rel="noopener">Visit localbot.in →</a>
+      <a href="#contact" class="btn btn-outline">Join as a launch vendor</a>
+    </div>
+    <p class="reveal" style="text-align:center;color:var(--muted);font-size:.9rem;margin-top:18px">LocalBot is in a limited pilot with neighbourhood vendors in Hyderabad. Android and iOS apps are on the way.</p>
   </div>
 </section>
 
@@ -503,7 +571,8 @@
         <h5>Products</h5>
         <a href="https://localbot.in">LocalBot</a>
         <a href="#products">MeterBot</a>
-        <a href="#products">Custom bots</a>
+        <a href="#products">Voltly (coming soon)</a>
+        <a href="#contact">Custom bots</a>
       </div>
       <div>
         <h5>Company</h5>
